@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌾 BharatAgro - Farmer's Marketplace
 
-## Getting Started
+BharatAgro is a modern, direct-to-consumer agricultural marketplace designed to empower farmers by cutting out the middlemen. The platform seamlessly connects local farmers with buyers, ensuring fair pricing, direct communication, and a streamlined supply chain.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*   👨‍🌾 **Farmer Dashboard:** Farmers can manage their profiles, add their produce (with prices and stock), and track their active/completed orders directly.
+*   🛒 **Buyer Dashboard:** Buyers can browse the marketplace, filter products, manage their wishlist, and purchase items using a seamless cart and checkout system.
+*   🔐 **Secure Authentication:** JWT-based authentication system ensuring safe registrations and logins for both Farmers and Buyers.
+*   🎨 **Modern UI/UX:** Built with a fully responsive, visually stunning glassmorphic and neon-dark theme providing an immersive user experience.
+*   ⚡ **Real-time Order Processing:** Instant checkout features allowing orders to be placed and reflected in dashboards without delay.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Technology Stack
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+*   **Framework:** Next.js (App Router)
+*   **Library:** React
+*   **Styling:** Tailwind CSS
+*   **Icons:** Lucide React
+*   **Database:** MongoDB
+*   **Authentication:** JWT (via `jose` library)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Getting Started
 
-## Learn More
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed along with a MongoDB database (local or Atlas cluster).
 
-To learn more about Next.js, take a look at the following resources:
+### Installation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Mayank-coder30/BharatAgro.git
+   cd BharatAgro
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-## Deploy on Vercel
+3. **Environment Setup:**
+   Create a `.env` file in the root directory and add the following variables:
+   ```env
+   MONGODB_URI=your_mongodb_connection_string
+   JWT_SECRET=your_jwt_secret
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. **Run the Development Server:**
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+5. **Open in Browser:**
+   Visit `http://localhost:3000` to interact with the application.
+
+## 🤝 Contribution
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+
+---
+*Built with ❤️ to support our agricultural heroes.*
